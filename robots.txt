@@ -1,0 +1,1 @@
+User-agent: *\nAllow: /\nSitemap: https://55deepakjanugaikar55.github.io/techai-earth/sitemap.xml\n

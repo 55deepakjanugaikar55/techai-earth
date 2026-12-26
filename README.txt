@@ -1,45 +1,37 @@
-TECHAI EARTH — STARTER WEBSITE
-================================
+TECHAI EARTH — UPDATED WEBSITE PACKAGE
+=====================================
 
-FILES
-- index.html       Homepage
-- styles.css       Responsive design and styling
-- app.js           Article cards, category filters, search and demo form
-- about.html       About page
-- privacy.html     Starter privacy policy (must be customized)
-- disclaimer.html  Starter disclaimer (must be customized)
-- contact.html     Contact page (add a public contact email)
-- article.html     Placeholder article page
+WHAT'S INCLUDED
+- Updated homepage with article cards, category filters and search
+- Five complete standalone beginner-friendly articles
+- Responsive article reading layout
+- Updated SEO metadata and canonical URLs
+- sitemap.xml and robots.txt
+- Existing About, Privacy, Disclaimer and Contact pages retained
+- Contact page still contains a placeholder: add an email address you control
 
-PREVIEW ON YOUR COMPUTER
-1. Extract the ZIP file.
-2. Open the techai-earth folder.
-3. Double-click index.html.
-4. It should open in your browser. Internet is needed for Google Fonts.
+PUBLISH THE UPDATE ON GITHUB
+1. Extract this ZIP on your computer.
+2. Open your GitHub repository:
+   https://github.com/55deepakjanugaikar55/techai-earth
+3. Open the repository's main branch (usually "main").
+4. Choose Add file > Upload files.
+5. Open the extracted "techai-earth-main" folder on your computer.
+6. Select all files INSIDE that folder (including index.html, app.js, styles.css,
+   the five new article HTML files, sitemap.xml and robots.txt).
+7. Drag those files into GitHub's upload area. Do not upload the parent folder
+   as a nested folder; index.html must remain at the repository root.
+8. Enter a commit message such as "Publish five TechAI Earth articles".
+9. Click Commit changes.
+10. Wait for GitHub Pages to finish deploying, then refresh the live site.
 
-PUBLISH FREE WITH CLOUDFLARE PAGES (DIRECT UPLOAD)
-1. Create/sign in to a Cloudflare account: https://dash.cloudflare.com/
-2. Open Workers & Pages in the dashboard.
-3. Choose Create application, then Pages / Get started.
-4. Choose Drag and drop your files.
-5. Project name: try techai-earth (if available).
-6. Upload the extracted techai-earth folder or a ZIP containing the site files.
-7. Choose Deploy site.
-8. Cloudflare will show your public address: https://YOUR-PROJECT.pages.dev
-
-IMPORTANT:
-- For direct upload, upload the extracted site folder or a ZIP with index.html at its top level.
-- If you use a ZIP, do not upload a ZIP that contains an extra parent folder around index.html.
-- Save your Cloudflare login securely. Never share passwords or verification codes.
-- If techai-earth is taken, choose a variation such as techai-earth-hub or thetechai-earth.
-
-BEFORE ADS / MONETIZATION
-- Replace placeholder and demo content with complete, original, useful articles.
-- Add your real contact details and a privacy policy that matches actual tools.
-- Test navigation and mobile layout.
-- Add Search Console after publishing and submit the sitemap when one is created.
-- Apply to Adsterra only after the website has substantial original content and all pages are complete. Approval and earnings are not guaranteed.
-- Never buy bot traffic or click your own ads.
-
-CONTENT NOTE
-The homepage currently contains six topic previews, not six completed articles. The newsletter is a visual demo and does not collect emails. The contact page has a placeholder. Finish these before presenting the website as a complete publication.
+IMPORTANT
+- This package does not connect the newsletter to an email provider.
+- Replace the Contact page email placeholder with an inbox you control.
+- Review Privacy Policy and Disclaimer so they accurately describe your real
+  services, analytics, cookies and advertising before applying for ads.
+- Article content is educational and should be fact-checked and edited before
+  publication. Tool features and prices can change.
+- A sitemap helps discovery but does not guarantee indexing or search ranking.
+- Ad network approval and earnings are never guaranteed. Publish useful,
+  original content and follow the network's current policies.
