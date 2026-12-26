@@ -23,3 +23,8 @@
 .native-ad-slot{max-width:800px;margin:34px auto;padding:18px 16px;text-align:center;border:1px solid var(--line);border-radius:10px;background:rgba(16,24,44,.45);overflow:hidden;min-height:90px}
 .native-ad-slot .ad-label{margin:0 0 10px;color:#8290aa;font-size:9px;letter-spacing:.16em;text-transform:uppercase}
 .native-ad-slot iframe,.native-ad-slot img{max-width:100%}
+
+/* Adsterra 468x60 display banner */
+.display-ad-slot{max-width:100%;margin:24px auto;padding:14px 10px;text-align:center;border:1px solid var(--line);border-radius:10px;background:rgba(16,24,44,.35);overflow-x:auto}
+.display-ad-slot .ad-label{margin:0 0 8px;color:#8290aa;font-size:9px;letter-spacing:.16em;text-transform:uppercase}
+.display-ad-slot iframe{max-width:100%}
